@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -134,7 +135,7 @@ export default function Jobs() {
                         <span className="text-2xl font-bold text-primary">{job.compatibility}%</span>
                       </div>
                       <p className="text-xs text-muted-foreground">{job.posted}</p>
-                      <Button size="sm">Apply Now</Button>
+                      <Link to={`/apply/${job.id}`}><Button size="sm">Apply Now</Button></Link>
                     </div>
                   </div>
                 </CardContent>

@@ -60,10 +60,10 @@ export default function Navbar() {
           >
             {highContrast ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </Button>
-          <Link to="/candidate-portal">
+          <Link to="/signin">
             <Button variant="outline" size="sm">Sign In</Button>
           </Link>
-          <Link to="/candidate-portal">
+          <Link to="/signup">
             <Button size="sm">Get Started</Button>
           </Link>
         </div>
@@ -100,7 +100,7 @@ export default function Navbar() {
             <Button variant="outline" size="sm" className="flex-1" onClick={toggleContrast}>
               {highContrast ? "Standard" : "High Contrast"}
             </Button>
-            <Link to="/candidate-portal" className="flex-1">
+            <Link to="/signup" className="flex-1">
               <Button size="sm" className="w-full">Get Started</Button>
             </Link>
           </div>

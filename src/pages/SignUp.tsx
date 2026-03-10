@@ -183,6 +183,11 @@ function CandidateForm() {
         <Label>Preferred Accommodations</Label>
         <Textarea placeholder="e.g. Screen reader support, flexible hours, remote work..." className="resize-none" rows={3} />
       </div>
+      <div className="space-y-2">
+        <Label htmlFor="cv">Upload CV</Label>
+        <Input id="cv" type="file" accept=".pdf,.doc,.docx" className="cursor-pointer" />
+        <p className="text-xs text-muted-foreground">Accepted formats: PDF, DOC, DOCX (max 10MB)</p>
+      </div>
     </>
   );
 }
