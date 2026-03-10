@@ -46,7 +46,7 @@ export default function EmployerPortal() {
                 Post inclusive job listings, define accommodations, and discover pre-matched candidates through AI-powered compatibility scoring.
               </p>
               <div className="flex gap-3">
-                <Button size="lg" className="gap-2">Post a Job <ArrowRight className="h-4 w-4" /></Button>
+                <Link to="/post-job"><Button size="lg" className="gap-2">Post a Job <ArrowRight className="h-4 w-4" /></Button></Link>
                 <Button size="lg" variant="outline">View Dashboard</Button>
               </div>
             </motion.div>
