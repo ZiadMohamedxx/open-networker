@@ -100,7 +100,7 @@ export default function Navbar() {
             <Button variant="outline" size="sm" className="flex-1" onClick={toggleContrast}>
               {highContrast ? "Standard" : "High Contrast"}
             </Button>
-            <Link to="/candidate-portal" className="flex-1">
+            <Link to="/signup" className="flex-1">
               <Button size="sm" className="w-full">Get Started</Button>
             </Link>
           </div>
