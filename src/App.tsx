@@ -10,6 +10,7 @@ import EmployerPortal from "./pages/EmployerPortal";
 import Jobs from "./pages/Jobs";
 import AccessibilityPage from "./pages/AccessibilityPage";
 import About from "./pages/About";
+import SignUp from "./pages/SignUp";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -28,6 +29,7 @@ const App = () => (
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/accessibility" element={<AccessibilityPage />} />
             <Route path="/about" element={<About />} />
+            <Route path="/signup" element={<SignUp />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>

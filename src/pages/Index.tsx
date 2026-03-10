@@ -93,9 +93,9 @@ export default function Index() {
                 through AI-driven matching, accessible design, and personalized accommodations.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
-                <Link to="/candidate-portal">
+                <Link to="/signup">
                   <Button size="lg" className="gap-2 w-full sm:w-auto">
-                    Find Opportunities <ArrowRight className="h-4 w-4" />
+                    Get Started <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
                 <Link to="/employer-portal">
