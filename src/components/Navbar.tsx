@@ -60,10 +60,10 @@ export default function Navbar() {
           >
             {highContrast ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </Button>
-          <Link to="/candidate-portal">
+          <Link to="/signin">
             <Button variant="outline" size="sm">Sign In</Button>
           </Link>
-          <Link to="/candidate-portal">
+          <Link to="/signup">
             <Button size="sm">Get Started</Button>
           </Link>
         </div>
