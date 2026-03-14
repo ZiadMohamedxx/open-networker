@@ -9,7 +9,7 @@ const features = [
   { icon: Contrast, title: "High Contrast Mode", desc: "Toggle high contrast for improved visibility. All colors meet WCAG AAA standards." },
   { icon: ScanSearch, title: "Screen Reader ARIA Labels", desc: "Every interactive element has proper ARIA labels and roles for full screen reader compatibility." },
   { icon: Keyboard, title: "Keyboard Navigation", desc: "Complete keyboard navigation with visible focus indicators. Tab through every feature without a mouse." },
-  { icon: Mic, title: "Voice Navigation", desc: "Navigate and interact with the platform using voice commands for hands-free access." },
+  { icon: Mic, t,mfjnusfuiitle: "Voice Navigation", desc: "Navigate and interact with the platform using voice commands for hands-free access." },
   { icon: Subtitles, title: "Video Subtitles", desc: "All video content includes accurate captions and subtitles in multiple languages." },
   { icon: Volume2, title: "Text-to-Speech", desc: "Built-in screen reading for blind and low-vision users. Hear any content read aloud." },
   { icon: Hand, title: "Speech-to-Text", desc: "Dictate messages, fill forms, and search jobs using voice input for deaf and motor-impaired users." },
